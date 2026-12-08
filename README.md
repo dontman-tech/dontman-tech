@@ -35,7 +35,7 @@ I take an idea from a blank repo to something a stranger can use — voice assis
 - **🔐 NESAC** — A password strength checker that doesn't just score a password, it explains each weakness in plain language and suggests a stronger passphrase. Python + Flask.
 - **🔎 Spark** — An AI-powered browser that centralises smart search, Wikipedia lookups, live weather and current news into a single interface.
 
-**Also shipped:** [Portfolio](https://github.com/dontman-tech/portfolio) — zero-build glassmorphism portfolio template · [CTaDI](https://github.com/dontman-tech/CTaDI) — application portal with an admin review dashboard · [LiquidOS](https://github.com/dontman-tech/liquidOs26) — minimal desktop music player · [Pic to Sketch](https://github.com/dontman-tech/pic-to-sketch) — turns photos into pencil sketches · [Psycho Bot](https://github.com/dontman-tech/tamif-bot) — WhatsApp bot on Llama 3 & Groq
+**Also shipped or contributed to:** [Portfolio](https://github.com/dontman-tech/portfolio) — zero-build glassmorphism portfolio template · [CTaDI](https://github.com/dontman-tech/CTaDI) — application portal with an admin review dashboard · [LiquidOS](https://github.com/dontman-tech/liquidOs26) — minimal desktop music player · [Pic to Sketch](https://github.com/dontman-tech/pic-to-sketch) — turns photos into pencil sketches · [Psycho Bot](https://github.com/dontman-tech/tamif-bot) — WhatsApp bot on Llama 3 & Groq
 
 ---
 
