@@ -32,7 +32,7 @@ I take an idea from a blank repo to something a stranger can use — voice assis
 - **✋ Air Canvas** — Draw in the air with your finger: webcam hand landmarks mapped onto a 5-state gesture machine with a 6-colour palette. The smallest project I've built and the one that taught me the most about latency.
 - **🎲 Who Is Most Likely To** — A realtime party game where everyone joins by room code: codes skip look-alike glyphs, countdowns run off the server clock, and votes stay secret until the reveal. React + Vite + Upstash Redis.
 - **✨ Lumina** — An AI request-routing pipeline architected and deployed in 15 hours with a 3-person team, degrading gracefully under rate limits. Placed at the Prometheus AI Hackathon.
-- **🔐 NESAC** — A password strength checker that doesn't just score a password, it explains each weakness in plain language and suggests a stronger passphrase. Python + Flask.
+- **🔐 NESAC-password checker** — A password strength checker that doesn't just score a password, it explains each weakness in plain language and suggests a stronger passphrase. Python + Flask.
 - **🔎 Spark** — An AI-powered browser that centralises smart search, Wikipedia lookups, live weather and current news into a single interface.
 
 **Also shipped or contributed to:** [Portfolio](https://github.com/dontman-tech/portfolio) — zero-build glassmorphism portfolio template · [CTaDI](https://github.com/dontman-tech/CTaDI) — application portal with an admin review dashboard · [LiquidOS](https://github.com/dontman-tech/liquidOs26) — minimal desktop music player · [Pic to Sketch](https://github.com/dontman-tech/pic-to-sketch) — turns photos into pencil sketches · [Psycho Bot](https://github.com/dontman-tech/tamif-bot) — WhatsApp bot on Llama 3 & Groq
