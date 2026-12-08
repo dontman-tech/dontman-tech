@@ -14,14 +14,17 @@ I take an idea from a blank repo to something a stranger can use — voice assis
 | :--- | :--- |
 | **Brain** | 🧠 Deepening distributed systems & on-device ML |
 | **Coffee Level** | ☕ High-Performance Mode |
-| **Currently Building** | 🎓 [Euthora](https://github.com/dontman-tech/euthora) — connecting students with verified mentors |
-| **Shipping Next** | 🎙️ [ARIA](https://github.com/dontman-tech/aria-ai) — an assistant that keeps working when the internet doesn't |
+| **Currently Building** | 🛠️ [Gitrun](https://github.com/dontman-tech/Gitrun) — paste any repo and it builds, configures and runs it |
+| **Shipping Next** | 🧬 [MetaForge](https://github.com/dontman-tech/metadata-lab) — inspect, edit and embed metadata in images, PDFs and documents |
 | **Mood** | 🚀 Shipping to the device, not just to the repo |
 
 ---
 
 ### 🌟 Selected Work
 
+- **🛠️ Gitrun** — Paste a GitHub repo, a zip, or a local folder and it works out how to build and start it: detects the stack (Python, Node, Rust, Go, Java, Ruby, PHP, .NET, Docker), finds the API keys the project needs, explains where to get each one, and runs it in an isolated environment. Zero runtime dependencies on Python 3.11+.
+- **🧬 MetaForge** — Inspect, edit and embed metadata, XMP packets, code and prompts in images, PDFs, SVGs, Office and OpenDocument files. FastAPI + ExifTool backend, React + Vite frontend, server-side copies so the original file is never touched.
+- **🚗 Bethel Auto** — A car-insurance management platform: a Vercel serverless API on Upstash Redis, an admin back office and an agent calculator APK. Signed tariffs, hashed access codes, role-separated sessions and offline quoting with the last published tariff.
 - **🎙️ ARIA** — A voice assistant that answers offline and escalates to the cloud only when it must. Python brain + Kotlin Android bridge, 14 modular skills, 4 LLM backends, and a kill switch that halts everything at once.
 - **📱 Phoney** — Phone Link for Linux over the KDE Connect protocol: notifications, file transfer and clipboard sync, plus SMS, calls, battery, find-my-phone and scrcpy mirroring. TLS pairing verified end to end, zero-dependency web dashboard, tagged v0.1.0.
 - **♻️ Re-kollect** — A two-role Flutter marketplace for waste pickup where no system owns the last mile: geofenced confirmation (50 m location log), two-sided job verification, reliability scores, and dispatch to nearby collectors.
@@ -32,7 +35,7 @@ I take an idea from a blank repo to something a stranger can use — voice assis
 - **🔐 NESAC** — A password strength checker that doesn't just score a password, it explains each weakness in plain language and suggests a stronger passphrase. Python + Flask.
 - **🔎 Spark** — An AI-powered browser that centralises smart search, Wikipedia lookups, live weather and current news into a single interface.
 
-**Also shipped:** [XYRO CLI](https://github.com/XYBERCLAN/Xyro-Cli) — terminal AI coding agent on free model tiers · [XYBERSCAN](https://github.com/XYBERCLAN/XYBERSCAN) — web vulnerability scanner for African SMEs · [CTaDI](https://github.com/dontman-tech/CTaDI) — application portal with an admin review dashboard · [LiquidOS](https://github.com/dontman-tech/liquidOs26) — minimal desktop music player · [Pic to Sketch](https://github.com/dontman-tech/pic-to-sketch) — turns photos into pencil sketches · [Psycho Bot](https://github.com/dontman-tech/tamif-bot) — WhatsApp bot on Llama 3 & Groq
+**Also shipped:** [XYRO CLI](https://github.com/XYBERCLAN/Xyro-Cli) — terminal AI coding agent on free model tiers · [XYBERSCAN](https://github.com/XYBERCLAN/XYBERSCAN) — web vulnerability scanner for African SMEs · [Xyberclan Community Website](https://github.com/XYBERCLAN/XYBERCLAN-COMMUNITY-WEBSITE) — the community's home on the web, built by its own members · [Linux IDM](https://github.com/XYBERCLAN/linux-idm) — multi-threaded download manager for Linux · [Portfolio](https://github.com/dontman-tech/portfolio) — zero-build glassmorphism portfolio template · [CTaDI](https://github.com/dontman-tech/CTaDI) — application portal with an admin review dashboard · [LiquidOS](https://github.com/dontman-tech/liquidOs26) — minimal desktop music player · [Pic to Sketch](https://github.com/dontman-tech/pic-to-sketch) — turns photos into pencil sketches · [Psycho Bot](https://github.com/dontman-tech/tamif-bot) — WhatsApp bot on Llama 3 & Groq
 
 ---
 
